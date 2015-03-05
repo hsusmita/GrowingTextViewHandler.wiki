@@ -22,8 +22,8 @@ First create an instance of GrowingTextViewHandler. It takes an UITextView and i
       `self.handler.maximumNumberOfLines = 6`
     `}`
 
-    `func textViewDidChange(textView: UITextView) {`
-     `self.handler?.resizeTextView(animated:true)`
-   `}`
+    func textViewDidChange(textView: UITextView) {
+     self.handler?.resizeTextView(animated:true)
+   }
 
 
